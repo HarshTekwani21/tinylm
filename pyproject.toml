@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tinylm"
+version = "0.1.0"
+description = "Train a small (character-level GPT) language model from scratch in PyTorch - CPU friendly"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.0"]
+
+[project.scripts]
+tinylm = "tinylm.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["tinylm*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -1,0 +1,3 @@
+# TinyLM runs on CPU with PyTorch only. No other dependencies are needed.
+# Install with: pip install -r requirements.txt
+torch>=2.0

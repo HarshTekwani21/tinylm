@@ -1,0 +1,9 @@
+{
+  "steps": 400,
+  "seq_len": 64,
+  "batch_size": 32,
+  "n_layer": 4,
+  "n_head": 4,
+  "n_embd": 128,
+  "learning_rate": 0.003
+}
