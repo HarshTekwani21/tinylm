@@ -1,5 +1,7 @@
 # TinyLM — Train a Small Language Model From Scratch (PyTorch, CPU)
 
+[![CI](https://github.com/HarshTekwani21/tinylm/actions/workflows/ci.yml/badge.svg)](https://github.com/HarshTekwani21/tinylm/actions/workflows/ci.yml) [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A complete, original, decoder-only Transformer language model written from
 scratch in PyTorch (no pretrained weights, no downloads, fully offline).
 It trains on a small bundled synthetic corpus on CPU in well under two
